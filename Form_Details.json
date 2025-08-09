@@ -1,0 +1,26 @@
+[
+    {
+        "Field Name": "username",
+        "Input Type": "text",
+        "Default Value": "N/A",
+        "Required": false
+    },
+    {
+        "Field Name": "password",
+        "Input Type": "password",
+        "Default Value": "N/A",
+        "Required": false
+    },
+    {
+        "Field Name": "terms",
+        "Input Type": "checkbox",
+        "Default Value": "N/A",
+        "Required": false
+    },
+    {
+        "Field Name": "N/A",
+        "Input Type": "submit",
+        "Default Value": "Submit",
+        "Required": false
+    }
+]
